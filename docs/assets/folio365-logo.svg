@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <!-- Back morphing sheet (Bright Luminous Cyan-Aqua) -->
+    <linearGradient id="sheetBack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6BF4FF"/>
+      <stop offset="100%" stop-color="#14B8D4"/>
+    </linearGradient>
+    <!-- Main folded-corner document sheet (Vibrant Sovereign Fluent Teal) -->
+    <linearGradient id="sheetMain" x1="0" y1="0" x2="0.95" y2="1">
+      <stop offset="0%" stop-color="#22C4DE"/>
+      <stop offset="52%" stop-color="#1192AA"/>
+      <stop offset="100%" stop-color="#0A6B7E"/>
+    </linearGradient>
+    <!-- Crisp Dog-ear folded corner highlight -->
+    <linearGradient id="dogEar" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4FCFF"/>
+      <stop offset="100%" stop-color="#6CEAF7"/>
+    </linearGradient>
+    <!-- Front Floating Microsoft 365 Fluent Tile (Vibrant Teal + crisp glass) -->
+    <linearGradient id="frontTile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#15A5BE"/>
+      <stop offset="100%" stop-color="#086477"/>
+    </linearGradient>
+    <filter id="tileShadow" x="-18%" y="-18%" width="144%" height="144%">
+      <feDropShadow dx="1.8" dy="2.6" stdDeviation="2.0" flood-color="#042E38" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <!-- Layer 1: Secondary Angled Morphing Sheet (fills upper-right corner cleanly) -->
+  <rect x="23" y="2.5" width="35" height="48" rx="6" transform="rotate(6.5 40.5 26.5)" fill="url(#sheetBack)"/>
+
+  <!-- Layer 2: Primary Folded-Corner Document Sheet (large, full-bleed) -->
+  <path d="M20.5 7.5 h24.5 l15 15 v34 a6 6 0 0 1 -6 6 h-33.5 a6 6 0 0 1 -6 -6 v-43 a6 6 0 0 1 6 -6 z" fill="url(#sheetMain)"/>
+
+  <!-- Crisp Dog-Ear Folded Page Corner -->
+  <path d="M45 7.5 v10.5 a4.5 4.5 0 0 0 4.5 4.5 h10.5 z" fill="url(#dogEar)"/>
+  <!-- Subtle shadow under dog-ear fold -->
+  <path d="M45 22.5 h15 l-15 4.2 z" fill="#053C49" opacity="0.26"/>
+
+  <!-- Precision document accent bars inside sheet (right side) -->
+  <rect x="40" y="31.5" width="14.5" height="3.2" rx="1.6" fill="#FFFFFF" opacity="0.88"/>
+  <rect x="40" y="38.2" width="11.2" height="3.2" rx="1.6" fill="#FFFFFF" opacity="0.65"/>
+  <rect x="40" y="45.0" width="14.5" height="3.2" rx="1.6" fill="#6BF4FF" opacity="0.95"/>
+
+  <!-- Layer 3: Iconic Microsoft 365 Front Floating Fluent Tile (larger & bolder) -->
+  <g filter="url(#tileShadow)">
+    <rect x="1.5" y="15.5" width="36.5" height="36.5" rx="8" fill="url(#frontTile)" stroke="rgba(255,255,255,0.48)" stroke-width="1.2"/>
+    <!-- Subtle top glass sheen -->
+    <path d="M9.5 16.5 h20.5 a7 7 0 0 1 7 7 v3.5 c-11.5 -3.4 -23 -3.4 -34.5 0 v-3.5 a7 7 0 0 1 7 -7 z" fill="#FFFFFF" opacity="0.16"/>
+    <!-- Bold Geometric "F" Mark -->
+    <path d="M12.2 23.2 h15.8 v4.2 h-10.8 v4.9 h9.2 v4.1 h-9.2 v8.6 h-5.0 V23.2 z" fill="#FFFFFF"/>
+    <!-- Precision luminous aqua accent dot -->
+    <circle cx="28.6" cy="42.5" r="2.6" fill="#6BF4FF"/>
+  </g>
+</svg>
